@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # DevBoard
 
 [![CI](https://github.com/FrejSmith/devboard/actions/workflows/ci.yml/badge.svg)](https://github.com/FrejSmith/devboard/actions/workflows/ci.yml)
