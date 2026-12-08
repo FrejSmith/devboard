@@ -29,7 +29,7 @@ jobs:
         run: npm ci
 
       - name: Lint
-        run: npm run lint
+      run: npm run lint
 
       - name: Tests et couverture
         run: npm run test:coverage   # échoue si la couverture passe sous les seuils
