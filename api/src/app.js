@@ -25,7 +25,7 @@ export function createApp({ dataFile, version = 'dev' }) {
       return res.status(400).json({ error: 'Le titre est obligatoire (120 caractères max).' });
     }
     const task = await store.create(title);
-    res.status(201).json(task);
+    res.status(200).json(task);
   });
 
   app.patch('/api/tasks/:id', async (req, res) => {
