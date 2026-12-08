@@ -120,3 +120,4 @@ On ne commite jamais directement sur `main`. Chaque changement suit le même flu
 2. Commiter et pousser : `git push -u origin nom-de-la-branche`
 3. Ouvrir une pull request vers `main` et attendre que les checks soient verts
 4. Relire les changements, fusionner, puis supprimer la branche
+Projet réalisé dans le cadre de la formation CDA.
