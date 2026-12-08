@@ -31,9 +31,16 @@ jobs:
       - name: Lint
         run: npm run lint
 
-      - name: Tests
-        run: npm test
+      - name: Tests et couverture
+        run: npm run test:coverage   # échoue si la couverture passe sous les seuils
 
+      - name: Publier le rapport de couverture
+        if: always()                 # même si les tests ont échoué
+        uses: actions/upload-artifact@v7
+        with:
+          name: couverture-api
+          path: api/coverage/
+          retention-days: 7
   front:
     name: Front - lint, tests et build
     runs-on: ubuntu-latest
