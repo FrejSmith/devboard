@@ -1,0 +1,20 @@
+# Dependabot ouvre des pull requests de mise à jour, qui passent par la CI comme les autres
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories: ["/api", "/front"]
+    schedule:
+      interval: weekly
+    groups:
+      dependances-dev:   # une seule PR pour toutes les mises à jour d'outils
+        dependency-type: development
+
+  - package-ecosystem: docker
+    directories: ["/api", "/front"]
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
